@@ -139,7 +139,7 @@
   },
   "dependencies": {
     "@headlessui/react": "^2.2.10",
-    "@vercel/functions": "^3.11.3",
+    "@vercel/functions": "^4.0.6",
     "@vercel/stega": "^1.1.0",
     "clsx": "^2.1.1",
     "postcss-cli": "^11.0.1",
