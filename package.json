@@ -142,7 +142,7 @@
     "@vercel/functions": "^4.0.6",
     "@vercel/stega": "^1.1.0",
     "clsx": "^2.1.1",
-    "postcss-cli": "^11.0.1",
+    "postcss-cli": "^12.0.0",
     "tailwind-merge": "^3.7.1",
     "zustand": "^5.1.0"
   }
